@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "ASK-StreamDiag: atomic subtask failure diagnosis and prompt perturbation boundary analysis for streaming LLM evaluation"
+message: "If you use this software or the archived diagnostic records, please cite this record."
+version: 2.0.0
+date-released: 2026-12-15
+license: MIT
+doi: 10.5281/zenodo.25242151
+repository-code: https://github.com/Jacob43-de/ASK-StreamDiag
+authors:
+  - family-names: Liu
+    given-names: Xiangyue
+    affiliation: "School of Mathematics and Artificial Intelligence, Chongqing University of Arts and Sciences, Chongqing 402160, China"
+  - family-names: Chen
+    given-names: Ziwei
+    affiliation: "Department of Electronics, Beijing Jiaotong University, Beijing 100044, China"
+keywords:
+  - language-model evaluation
+  - failure diagnosis
+  - subtask evaluation
+  - prompt sensitivity
+  - sequential task streams
+  - model routing

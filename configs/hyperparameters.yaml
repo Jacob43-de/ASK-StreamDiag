@@ -1,0 +1,12 @@
+# ASK-StreamDiag v2.0.0 -- frozen hyperparameters (manuscript Table "Hyperparameter settings")
+memory_size_B: 16              # maximum number of stored streaming examples
+prompt_variants_P: 5           # |P_diag|, fixed in every experiment and case study
+tau_low: 0.2                   # r <  tau_low            -> MSU
+tau_high: 0.8                  # tau_low <= r < tau_high -> PSK;  r >= tau_high -> reliable
+judge_temperature: 0.2
+target_temperature: [0.0, 0.2]
+routing_update_interval_steps: 50
+stream_permutations_S: 5
+heldout_repair_seed: 42
+milestone_seeds: [42, 101, 202, 303, 404]
+disjoint_repair: true          # P_diag and P_repair share no template

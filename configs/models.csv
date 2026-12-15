@@ -1,0 +1,10 @@
+role,model,snapshot_identifier,notes
+target,Qwen,,target model
+target,Kimi-k2.6,,target model
+target,Zhipu-GLM-4,,target model
+target,DouBao-seed-2.0-lite,,target model
+target,GPT-3.5-turbo,,target model
+target,Gemini-1.5-flash,,target model
+dispatcher,GPT-3.5-turbo,,Stage-1 subtask decomposition
+judge,GPT-4,,Stage-2 subtask verdicts (temperature 0.2)
+route_target,GPT-4,,"All-Route" and MSU remediation endpoint
