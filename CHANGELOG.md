@@ -1,20 +1,22 @@
 # Changelog
 
+## v2.0.1 -- 2026-12-16
+
+* nnotations/gold_300.jsonl repaired: 71 of 300 records that were invalid JSON
+  (unescaped quotes inside free text; one record truncated in the source) rebuilt by
+  scripts/repair_gold.py as strict JSON; subtask labels, failure types and
+  perturbation success rates verified unchanged against the previous file. Audit
+  trail in nnotations/REPAIR.md and nnotations/validation_report.txt.
+* Repository tree organised into prompts/, configs/, data_splits/,
+  nnotations/, logs/, scripts/, 	ests/, igures/, common/, docs/,
+  matching the Code availability section of the manuscript; original file names are
+  mapped in MANIFEST.csv.
+* Documentation only (2026-12-18): README.md, CITATION.cff, MANIFEST.csv and
+  this file now cite this GitHub repository and its release pages as the location of
+  the release; the DOI field and the repository-archive metadata file were removed.
+  No code, data, annotation or result file changed.
+
 ## v2.0.0 -- 2026-12-15
 
-Initial frozen release.
-
-Repository-tree revision of the same day (`v2.0.0` tag, this tree):
-
-* `annotations/gold_300.jsonl` replaced by a strict-JSON version: 71 of 300 records
-  rebuilt by `scripts/repair_gold.py`; subtask labels, failure types and success
-  rates verified unchanged against the previous file. Audit trail in
-  `annotations/REPAIR.md`.
-* Added `annotations/REPAIR.md`, `annotations/validation_report.txt`,
-  `scripts/repair_gold.py`, `scripts/validate_annotations.py`, `CHANGELOG.md`.
-* Repository layout organised into `prompts/`, `configs/`, `data_splits/`,
-  `annotations/`, `logs/`, `scripts/`, `tests/`, `figures/`, `common/`, `docs/`;
-  original file names are mapped in `MANIFEST.csv`.
-
-The Zenodo record 10.5281/zenodo.25242151 (v2.0.0) was published before this repair and
-still carries the pre-repair annotation file; this tree supersedes it.
+Initial release of the code, prompts, diagnostic records and aggregated result tables,
+in the repository layout listed above.

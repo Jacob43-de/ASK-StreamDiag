@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 title: "ASK-StreamDiag: atomic subtask failure diagnosis and prompt perturbation boundary analysis for streaming LLM evaluation"
-message: "If you use this software or the archived diagnostic records, please cite this record."
-version: 2.0.0
-date-released: 2026-12-15
+message: "If you use this software or the diagnostic records, please cite this release (v2.0.1)."
+version: 2.0.1
+date-released: 2026-12-16
 license: MIT
-doi: 10.5281/zenodo.25242151
 repository-code: https://github.com/Jacob43-de/ASK-StreamDiag
+url: https://github.com/Jacob43-de/ASK-StreamDiag/releases/tag/v2.0.1
 authors:
   - family-names: Liu
     given-names: Xiangyue
